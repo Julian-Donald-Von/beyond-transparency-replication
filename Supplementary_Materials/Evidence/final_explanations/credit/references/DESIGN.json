@@ -1,0 +1,236 @@
+{
+  "groups": {
+    "laufkont": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "moral": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "verw": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "sparkont": [
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "beszeit": [
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "rate": [
+      29,
+      30,
+      31,
+      32
+    ],
+    "famges": [
+      33,
+      34,
+      35,
+      36
+    ],
+    "buerge": [
+      37,
+      38,
+      39
+    ],
+    "verm": [
+      40,
+      41,
+      42,
+      43
+    ],
+    "wohn": [
+      44,
+      45,
+      46
+    ],
+    "beruf": [
+      47,
+      48,
+      49,
+      50
+    ],
+    "telef": [
+      51,
+      52
+    ],
+    "gastarb": [
+      53,
+      54
+    ],
+    "laufzeit": [
+      55
+    ],
+    "hoehe": [
+      56
+    ],
+    "wohnzeit": [
+      57
+    ],
+    "alter": [
+      58
+    ],
+    "weitkred": [
+      59
+    ],
+    "bishkred": [
+      60
+    ],
+    "pers": [
+      61
+    ]
+  },
+  "legacy_groups": [
+    "laufkont",
+    "moral",
+    "verw",
+    "sparkont",
+    "beszeit",
+    "rate",
+    "famges",
+    "buerge",
+    "verm",
+    "wohn",
+    "beruf",
+    "telef",
+    "gastarb"
+  ],
+  "references": {
+    "uniform8": {
+      "fit_positions": [
+        392,
+        437,
+        323,
+        148,
+        197,
+        57,
+        198,
+        55
+      ],
+      "source_row_indices": [
+        124,
+        894,
+        320,
+        212,
+        294,
+        162,
+        998,
+        437
+      ],
+      "primary_category": "gastarb",
+      "primary_counts": {
+        "1": 1,
+        "2": 7
+      }
+    },
+    "balanced8": {
+      "fit_positions": [
+        299,
+        58,
+        684,
+        689,
+        428,
+        291,
+        323,
+        586
+      ],
+      "source_row_indices": [
+        652,
+        996,
+        559,
+        743,
+        659,
+        606,
+        320,
+        986
+      ],
+      "primary_category": "gastarb",
+      "primary_counts": {
+        "1": 4,
+        "2": 4
+      }
+    },
+    "majority8": {
+      "fit_positions": [
+        519,
+        619,
+        589,
+        1,
+        179,
+        355,
+        106,
+        171
+      ],
+      "source_row_indices": [
+        256,
+        70,
+        690,
+        726,
+        321,
+        741,
+        499,
+        586
+      ],
+      "primary_category": "gastarb",
+      "primary_counts": {
+        "1": 0,
+        "2": 8
+      }
+    },
+    "minority8": {
+      "fit_positions": [
+        328,
+        73,
+        428,
+        42,
+        438,
+        38,
+        235,
+        291
+      ],
+      "source_row_indices": [
+        357,
+        57,
+        659,
+        487,
+        976,
+        213,
+        324,
+        606
+      ],
+      "primary_category": "gastarb",
+      "primary_counts": {
+        "1": 8,
+        "2": 0
+      }
+    }
+  },
+  "source_hashes": {
+    "D:\\MusicAI\\experiments\\probe_general_mechanism\\20261023\\legal_domain_kernelshap_credit_employment_v1\\data\\SouthGermanCredit.asc": "5f363343f356ca38a0236baab849e472846399b2176ccc5bd686483dd8a7562f",
+    "D:\\MusicAI\\experiments\\probe_general_mechanism\\20261023\\legal_domain_kernelshap_credit_employment_v1\\run_v2.py": "8da587f871ec85001b09a23c0c0459d0ddb6c131310f95728f066533c3f5c10e"
+  },
+  "query_selection": "deterministic stratified set, 100 validation rows; newly declared protocol"
+}

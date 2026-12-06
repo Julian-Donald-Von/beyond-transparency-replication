@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite this computational replication archive and the accompanying manuscript."
+title: "Beyond Transparency: Computational Replication Materials"
+type: software
+authors:
+  - family-names: Feng
+    given-names: Dongle
+version: "2026.12.06"
+date-released: 2026-12-06

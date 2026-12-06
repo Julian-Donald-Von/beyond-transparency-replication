@@ -1,0 +1,183 @@
+{
+  "domain": "adult",
+  "alpha": 100.0,
+  "converged": true,
+  "convergence_definition": "same-objective L-BFGS termination plus tighter-restart objective/probability stability",
+  "objective": 0.3237757047936017,
+  "gradient_inf": 0.00011864235920165146,
+  "checks": {
+    "first_success": true,
+    "continuation_success": true,
+    "objective_change_le_1e_6": true,
+    "training_probability_max_le_0_001": true,
+    "validation_probability_max_le_0_001": true
+  },
+  "continuation": {
+    "chunk": 2,
+    "accepted": true,
+    "checks": {
+      "first_success": true,
+      "continuation_success": true,
+      "objective_change_le_1e_6": true,
+      "training_probability_max_le_0_001": true,
+      "validation_probability_max_le_0_001": true
+    },
+    "first_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "continuation_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "first_iterations": 1,
+    "continuation_iterations": 167,
+    "first_nfev": 6,
+    "continuation_nfev": 175,
+    "objective_before_continuation": 0.32377578457000694,
+    "objective": 0.3237757047936017,
+    "objective_change": -7.977640525957952e-08,
+    "training_probability_max_change": 0.0003851323858446998,
+    "validation_probability_max_change": 0.00037457422374387317,
+    "gradient_inf": 0.00011864235920165146,
+    "seconds_this_attempt": 5.934805393218994
+  },
+  "attempts": [
+    {
+      "chunk": 1,
+      "accepted": false,
+      "checks": {
+        "first_success": true,
+        "continuation_success": false,
+        "objective_change_le_1e_6": false,
+        "training_probability_max_le_0_001": false,
+        "validation_probability_max_le_0_001": false
+      },
+      "first_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "continuation_message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "first_iterations": 524,
+      "continuation_iterations": 1000,
+      "first_nfev": 529,
+      "continuation_nfev": 1018,
+      "objective_before_continuation": 0.32378333408888543,
+      "objective": 0.3237757850358974,
+      "objective_change": -7.5490529880539725e-06,
+      "training_probability_max_change": 0.016998557264993608,
+      "validation_probability_max_change": 0.01155110571939344,
+      "gradient_inf": 9.145504859936428e-05,
+      "seconds_this_attempt": 5.253411531448364
+    },
+    {
+      "chunk": 2,
+      "accepted": true,
+      "checks": {
+        "first_success": true,
+        "continuation_success": true,
+        "objective_change_le_1e_6": true,
+        "training_probability_max_le_0_001": true,
+        "validation_probability_max_le_0_001": true
+      },
+      "first_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "continuation_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "first_iterations": 1,
+      "continuation_iterations": 167,
+      "first_nfev": 6,
+      "continuation_nfev": 175,
+      "objective_before_continuation": 0.32377578457000694,
+      "objective": 0.3237757047936017,
+      "objective_change": -7.977640525957952e-08,
+      "training_probability_max_change": 0.0003851323858446998,
+      "validation_probability_max_change": 0.00037457422374387317,
+      "gradient_inf": 0.00011864235920165146,
+      "seconds_this_attempt": 5.934805393218994
+    }
+  ],
+  "metrics": {
+    "auc": 0.9126969709925249,
+    "logloss": 0.30807369621546715,
+    "brier": 0.09843396860582192,
+    "r2": 0.4587078895986989,
+    "accuracy": 0.8572777777777778,
+    "prediction_std": 0.28099560731245643,
+    "prediction_min": 9.292436364633657e-05,
+    "prediction_max": 0.9994614733852712
+  },
+  "historical_300": {
+    "metrics": {
+      "auc": 0.9093169636709975,
+      "logloss": 0.3154021857105861,
+      "brier": 0.10053920791713146,
+      "r2": 0.4471310991283092,
+      "accuracy": 0.8548888888888889,
+      "prediction_std": 0.27120326404099776,
+      "prediction_min": 0.00044424436725505097,
+      "prediction_max": 0.9999981218844319
+    }
+  },
+  "native_adam": {
+    "domain": "adult",
+    "alpha": 100.0,
+    "n_fit": 30000,
+    "n_valid": 18000,
+    "encoded_inputs": 110,
+    "total_epochs": 857,
+    "converged": true,
+    "convergence_definition": "sklearn Adam training-loss criterion tol=1e-5, n_iter_no_change=100",
+    "budget_exhausted": false,
+    "adam_t": 857,
+    "no_improvement_count": 101,
+    "objective": 0.3274895063543382,
+    "gradient_inf": 0.0010621498738029949,
+    "metrics": {
+      "auc": 0.9124652985683036,
+      "logloss": 0.3086917369615312,
+      "brier": 0.09857351218566147,
+      "r2": 0.4579405341837529,
+      "accuracy": 0.8581666666666666,
+      "prediction_std": 0.27963122619991926,
+      "prediction_min": 0.00013564958223281958,
+      "prediction_max": 0.9999999774459097
+    },
+    "backend": "CUDA_float64",
+    "historical_300": {
+      "metrics": {
+        "auc": 0.9093169636709975,
+        "logloss": 0.3154021857105861,
+        "brier": 0.10053920791713146,
+        "r2": 0.4471310991283092,
+        "accuracy": 0.8548888888888889,
+        "prediction_std": 0.27120326404099776,
+        "prediction_min": 0.00044424436725505097,
+        "prediction_max": 0.9999981218844319
+      }
+    },
+    "continuation_500": {
+      "extra_epochs": 500,
+      "objective_before": 0.3274895063543382,
+      "objective_after": 0.325393166681453,
+      "objective_change": -0.0020963396728851946,
+      "training_probability_max_change": 0.04780119302901198,
+      "training_probability_mean_change": 0.003419611328176539,
+      "validation_probability_max_change": 0.05105956234883119,
+      "validation_probability_mean_change": 0.0034385316838188517,
+      "gradient_inf_after": 0.0004965595439482885
+    },
+    "seconds_this_attempt": 23.173052072525024,
+    "source_hashes": {
+      "D:\\MusicAI\\experiments\\probe_general_mechanism\\20261023\\legal_domain_kernelshap_credit_employment_v1\\data\\adult.data.csv": "26b38f8623766396e2ba0d1a235a283db8ed993cc32bf32fc8aab09708c3bdf2",
+      "D:\\MusicAI\\experiments\\probe_general_mechanism\\20261023\\legal_domain_kernelshap_credit_employment_v1\\run_v2.py": "8da587f871ec85001b09a23c0c0459d0ddb6c131310f95728f066533c3f5c10e"
+    },
+    "protocol_sha256": "0d422aaf51a279a109cae9a9ff5a6fe9a91780c56abc2696ea99b7d8db534281",
+    "script_sha256": "1223281efaab03b366d2e3035892141389d00c91c8dab5777b5e8ee4bf752855"
+  },
+  "n_fit": 30000,
+  "n_valid": 18000,
+  "encoded_inputs": 110,
+  "adam_epochs": 857,
+  "lbfgs_iterations": 1692,
+  "warm_start_source": "native_adam",
+  "source_hashes": {
+    "D:\\MusicAI\\experiments\\probe_general_mechanism\\20261023\\legal_domain_kernelshap_credit_employment_v1\\data\\adult.data.csv": "26b38f8623766396e2ba0d1a235a283db8ed993cc32bf32fc8aab09708c3bdf2",
+    "D:\\MusicAI\\experiments\\probe_general_mechanism\\20261023\\legal_domain_kernelshap_credit_employment_v1\\run_v2.py": "8da587f871ec85001b09a23c0c0459d0ddb6c131310f95728f066533c3f5c10e"
+  },
+  "protocol_sha256": "a3007cbbebbf5f69bc2bc406f4e222c6c25160af6100a5c82980637ba9c9c510",
+  "script_sha256": "47f0771436c2b3c74634f88c026fdd9bd401db16b862e0f8ed0df713fa313bdd",
+  "initial_cpu_cuda_check": {
+    "loss_error": 5.551115123125783e-17,
+    "gradient_max_error": 9.75781955236954e-18
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "n_models": 15,
+  "n_runs": 117,
+  "svd_problems": 81,
+  "comparison_checks": 438,
+  "max_svd_error": 5.2735593669694936e-15,
+  "scope": "Saved-array reconstruction; no refitting. Training-objective reconstruction from source data is recorded in the accompanying fresh verification receipt."
+}

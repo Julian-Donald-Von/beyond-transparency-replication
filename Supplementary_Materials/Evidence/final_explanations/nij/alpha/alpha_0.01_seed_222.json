@@ -1,0 +1,13 @@
+{
+  "seed": 222,
+  "seconds": 15.615883111953735,
+  "efficiency_max_abs": 5.640283869670019e-16,
+  "independent_svd": {
+    "max_abs_difference": 4.0245584642661925e-16,
+    "passed": true,
+    "scope": "last query in this run; identical sampled design, independent SVD solve",
+    "varying_inputs": 96
+  },
+  "warnings": [],
+  "file_sha256": "6e493afa3100ba5fe218c10256720659164b99fdbfe36a902902bd7d2a181dc5"
+}

@@ -1,0 +1,188 @@
+{
+  "groups": {
+    "workclass": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "education": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "marital-status": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "occupation": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+    ],
+    "relationship": [
+      49,
+      50,
+      51,
+      52,
+      53,
+      54
+    ],
+    "race": [
+      55,
+      56,
+      57,
+      58,
+      59
+    ],
+    "sex": [
+      60,
+      61
+    ],
+    "native-country": [
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103
+    ],
+    "age": [
+      104
+    ],
+    "fnlwgt": [
+      105
+    ],
+    "education-num": [
+      106
+    ],
+    "capital-gain": [
+      107
+    ],
+    "capital-loss": [
+      108
+    ],
+    "hours-per-week": [
+      109
+    ]
+  },
+  "legacy_groups": [
+    "workclass",
+    "education",
+    "marital-status",
+    "occupation",
+    "relationship",
+    "race",
+    "sex",
+    "native-country"
+  ],
+  "query_source_indices": [
+    34035,
+    23148,
+    25176,
+    43322,
+    27565,
+    12821,
+    27444,
+    21517,
+    10394,
+    34729,
+    39468,
+    31304,
+    28870,
+    14284,
+    15304,
+    20563,
+    32808,
+    25505,
+    18247,
+    11423
+  ],
+  "background_source_indices": [
+    14287,
+    34205,
+    28968,
+    37981,
+    2455,
+    45999,
+    6814,
+    29622
+  ],
+  "source_hashes": {
+    "D:\\MusicAI\\experiments\\probe_general_mechanism\\20261023\\legal_domain_kernelshap_credit_employment_v1\\data\\adult.data.csv": "26b38f8623766396e2ba0d1a235a283db8ed993cc32bf32fc8aab09708c3bdf2",
+    "D:\\MusicAI\\experiments\\probe_general_mechanism\\20261023\\legal_domain_kernelshap_credit_employment_v1\\run_v2.py": "8da587f871ec85001b09a23c0c0459d0ddb6c131310f95728f066533c3f5c10e"
+  }
+}

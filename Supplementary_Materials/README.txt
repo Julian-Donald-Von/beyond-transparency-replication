@@ -1,0 +1,17 @@
+Beyond Transparency — Supplementary Materials
+
+This archive accompanies the English manuscript dated 5 December 2026. Its fitted-model results use the final weights accepted on 1 December. The analytic and synthetic controls retain their constructed inputs and outputs, independently of model training.
+
+Open the Tables folder for the five complete CSV tables. S1 gives all 15 final models; the historical 300-iteration columns are omitted from this export. S2 contains all 120 paired metric comparisons (3 datasets × 10 model pairs × 4 metrics). S3 contains both all-original-feature and categorical-only ranking scopes. S4 gives every model pair's attribution counts. S5 gives the corresponding cell records. The article reports the all-original-feature scope.
+
+Log loss and Brier score have their ordinary positive-loss signs. A difference is first-listed minus second-listed model score. AUC and R² increase with performance; the losses decrease. The point estimate is the observed validation-score difference. Confidence limits are percentiles of the paired bootstrap differences. The fields named new_* in S1 identify the final accepted fit.
+
+Evidence contains the final model weights, validation predictions, accepted restart arrays, query and reference designs, all 117 explanation runs, 81 saved last-query coalition designs for independent SVD reconstruction, and all bootstrap draws. Original records retain source hashes and provenance paths. Those paths identify the source used; opening and analysing the supplied arrays uses the relative paths inside this archive.
+
+Run Code/reproduce_saved_results.py with Python and NumPy from any working directory after extraction. It recalculates validation metrics, all paired intervals, reference-change rates and model-version sign counts, reconstructs grouped outputs and query predictions, and independently solves every saved last-query weighted least-squares problem. It writes RECOMPUTED_VERIFICATION.json beside this README. No model is refitted. Evidence/INDEPENDENT_SOURCE_DATA_VERIFICATION.json records the separate verification using the original datasets, which also recomputed the training objective and restart predictions from saved weights.
+
+The recorded environment is in Evidence/ENVIRONMENT.json. It includes Python 3.13.14, NumPy 2.5.2, SciPy 1.18.0, scikit-learn 1.9.0, SHAP 0.52.0 and LIME 0.2.0.1. The saved-array script requires only NumPy. Code/Source_Data supplies the exact source inputs and reviewed loader/encoder; Code/Fitting supplies the fitting and explanation code. Code/verify_source_results.py independently reconstructs final results from these source inputs without fitting. Code/Fitting/README.txt explains the portability edits and refitting commands. Dataset attribution is in DATA_SOURCES.txt.
+
+Reference_Labels.json maps stored reference identifiers to readable sampling conditions and realized category counts. For NIJ, the inherited identifier majority8 selects White records and minority8 selects Black records. Black records are more numerous in the NIJ data. The labels identify selected categories, not demographic majority status.
+
+Controls contains the complete affine, sparse additive and finite-domain numerical constructions used in the article. CSV and JSON records open with ordinary spreadsheet or text software; NPZ arrays open with NumPy. SHA256SUMS.txt lists every supplied file except itself.

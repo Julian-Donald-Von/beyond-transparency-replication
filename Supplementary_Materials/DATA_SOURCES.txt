@@ -1,0 +1,7 @@
+Source datasets and provenance
+
+South German Credit (Update): Ulrike Groemping, UCI Machine Learning Repository, https://doi.org/10.24432/C5QG88 ; https://archive.ics.uci.edu/dataset/573/south+german+credit+update . UCI identifies the dataset as CC BY 4.0.
+Adult: Barry Becker and Ronny Kohavi, UCI Machine Learning Repository, https://doi.org/10.24432/C5XW20 . The supplied CSV is the exact prepared source file used in the archived study; its hash and fitting-only transformations are recorded.
+NIJ Recidivism Forecasting Challenge: National Institute of Justice, https://nij.ojp.gov/funding/recidivism-forecasting-challenge ; public full dataset https://data.ojp.usdoj.gov/Courts/NIJ-s-Recidivism-Challenge-Full-Dataset/ynf5-u8nk/about_data . The outcome and variable definitions follow the cited challenge. The supplied reviewed loader selects the official training side.
+
+Source hashes in each Evidence/design/*/ENCODING.json identify the exact dataset and loader or encoder files. Original absolute paths in those records are provenance labels. The copies under Code/Source_Data resolve the files needed by this archive.

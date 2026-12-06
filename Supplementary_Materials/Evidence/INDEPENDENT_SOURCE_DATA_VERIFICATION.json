@@ -1,0 +1,729 @@
+{
+  "exact_control": {
+    "passed": true,
+    "max_absolute_error": 1.3877787807814457e-16,
+    "coordinate_changes": 192,
+    "opposite_nonzero_signs": 32,
+    "block_sum_changes": 64,
+    "source_sha256": "fa78d036636c99a16fc76aaff52789dbe79f7c5f7abb696674b99460839115d2",
+    "note": "Exact finite-domain construction, independent of training convergence; old fitted-model results are not thereby verified."
+  },
+  "models": [
+    {
+      "domain": "nij",
+      "alpha": 0.01,
+      "passed": true,
+      "adam_epochs": 18832,
+      "lbfgs_iterations": 2,
+      "source_result_sha256": "8ba180487e85bf623dc1f0e0685dbec852b5ba2f5c07dc9ae9b10b665b5e2a5b"
+    },
+    {
+      "domain": "nij",
+      "alpha": 0.1,
+      "passed": true,
+      "adam_epochs": 19582,
+      "lbfgs_iterations": 56322,
+      "source_result_sha256": "e36ca697af15e6fa784a11b31c15a54f5a2608835bb15d0dad80db5e01c54296"
+    },
+    {
+      "domain": "nij",
+      "alpha": 1.0,
+      "passed": true,
+      "adam_epochs": 13457,
+      "lbfgs_iterations": 1667,
+      "source_result_sha256": "27d39f72ab9cf96583b72a9e4d8c7f93204d6cdfc729c743152a549efcc4664e"
+    },
+    {
+      "domain": "nij",
+      "alpha": 10.0,
+      "passed": true,
+      "adam_epochs": 5694,
+      "lbfgs_iterations": 18065,
+      "source_result_sha256": "625aeb6db4232f0209224c9011a39a9fb79f0608c6540e3319864bfd7e7d24ac"
+    },
+    {
+      "domain": "nij",
+      "alpha": 100.0,
+      "passed": true,
+      "adam_epochs": 642,
+      "lbfgs_iterations": 3122,
+      "source_result_sha256": "c7a98982fc5db815e260e653cf452bbe0307335b46f8bdb828373e93f422aea7"
+    },
+    {
+      "domain": "credit",
+      "alpha": 0.01,
+      "passed": true,
+      "adam_epochs": 1785,
+      "lbfgs_iterations": 3083,
+      "source_result_sha256": "d4137bd30a5117236dcaa493b13560c570a1e75b504342a2fa747c0f5ba9eee7"
+    },
+    {
+      "domain": "credit",
+      "alpha": 0.1,
+      "passed": true,
+      "adam_epochs": 2045,
+      "lbfgs_iterations": 2550,
+      "source_result_sha256": "3a253ffb99cb661311b3b705c5df2d7a0b645ff316515287b89e2bcfa4d5065a"
+    },
+    {
+      "domain": "credit",
+      "alpha": 1.0,
+      "passed": true,
+      "adam_epochs": 2453,
+      "lbfgs_iterations": 9009,
+      "source_result_sha256": "1f505638d058179c0ce4ce1289e1db439f066f81b6e50e91e5db80298a05fd17"
+    },
+    {
+      "domain": "credit",
+      "alpha": 10.0,
+      "passed": true,
+      "adam_epochs": 1572,
+      "lbfgs_iterations": 3325,
+      "source_result_sha256": "8ac978b0f3e06a2fe2a1c5f3f7fb9060d37875f1234b1b7eb5e6f93d4130b9ea"
+    },
+    {
+      "domain": "credit",
+      "alpha": 100.0,
+      "passed": true,
+      "adam_epochs": 670,
+      "lbfgs_iterations": 34,
+      "source_result_sha256": "f47f123e7578d9487dc8e6330a09536328fafee7c93cec89828f27d23a6d1f5a"
+    },
+    {
+      "domain": "adult",
+      "alpha": 0.01,
+      "passed": true,
+      "adam_epochs": 3564,
+      "lbfgs_iterations": 19690,
+      "source_result_sha256": "a36927a2040f675238589444dda4fcab3601ceff1f699be6019743cdb6afe346"
+    },
+    {
+      "domain": "adult",
+      "alpha": 0.1,
+      "passed": true,
+      "adam_epochs": 3294,
+      "lbfgs_iterations": 14082,
+      "source_result_sha256": "0e23d7814b609f9d22c0c94114ef8be976fd8e5022f0521a6c9c3d9c70b2670d"
+    },
+    {
+      "domain": "adult",
+      "alpha": 1.0,
+      "passed": true,
+      "adam_epochs": 2088,
+      "lbfgs_iterations": 10651,
+      "source_result_sha256": "58522b7a141e3769afc3d2f8e0dc2c2521eb8d5821cefb105c65e54e6c9462d8"
+    },
+    {
+      "domain": "adult",
+      "alpha": 10.0,
+      "passed": true,
+      "adam_epochs": 1060,
+      "lbfgs_iterations": 7119,
+      "source_result_sha256": "3950ba9cd4163c7d0fe24a826988a8af3858506fa78f71dd157df388606b561c"
+    },
+    {
+      "domain": "adult",
+      "alpha": 100.0,
+      "passed": true,
+      "adam_epochs": 857,
+      "lbfgs_iterations": 1692,
+      "source_result_sha256": "497e4ec543e32974e5d1da44b3a77ace32a8e975c5e0261052822182764a78d9"
+    }
+  ],
+  "explanation_runs": [
+    {
+      "file": "final_explanations\\nij\\alpha\\alpha_0.01_seed_111.npz",
+      "passed": true,
+      "sha256": "d15fa2cf0ac98084e1b3b0367a91106053ccaab02aac59192c641001a8db9e58"
+    },
+    {
+      "file": "final_explanations\\nij\\alpha\\alpha_0.01_seed_222.npz",
+      "passed": true,
+      "sha256": "6e493afa3100ba5fe218c10256720659164b99fdbfe36a902902bd7d2a181dc5"
+    },
+    {
+      "file": "final_explanations\\nij\\alpha\\alpha_0.01_seed_333.npz",
+      "passed": true,
+      "sha256": "2947602137c5f70686b7014f8a4035dec473bbfca137f5cb9656f8f79feb776e"
+    },
+    {
+      "file": "final_explanations\\nij\\alpha\\alpha_0.1_seed_111.npz",
+      "passed": true,
+      "sha256": "79066bd6d8a4adb28298df8ce5eddf2f6148a399be58918f20171222b9a0f2b5"
+    },
+    {
+      "file": "final_explanations\\nij\\alpha\\alpha_0.1_seed_222.npz",
+      "passed": true,
+      "sha256": "74a64bbaf916c722df45d289720df2615cf98dbc8036b8a97fea668cdfe9d406"
+    },
+    {
+      "file": "final_explanations\\nij\\alpha\\alpha_0.1_seed_333.npz",
+      "passed": true,
+      "sha256": "3b1766d253ee50da7a7c8e374c73f4a9c51c60ec74a5d3a02dd9df60ff390ff7"
+    },
+    {
+      "file": "final_explanations\\nij\\alpha\\alpha_100_seed_111.npz",
+      "passed": true,
+      "sha256": "77f3ffc27b0c601ce6f925848077e2e877cc2f61a5114ffab6d0c164e916f76b"
+    },
+    {
+      "file": "final_explanations\\nij\\alpha\\alpha_100_seed_222.npz",
+      "passed": true,
+      "sha256": "b5831d240c859939b217af83a1d003c7fe634326585557f389312074e93c85ce"
+    },
+    {
+      "file": "final_explanations\\nij\\alpha\\alpha_100_seed_333.npz",
+      "passed": true,
+      "sha256": "eba5012482176641338a575c83e3f381b7ad12d555bfed835f57302899b3ae99"
+    },
+    {
+      "file": "final_explanations\\nij\\alpha\\alpha_10_seed_111.npz",
+      "passed": true,
+      "sha256": "d3668c7ed39b7c631eb0a5456c917bc93f28156fb3374839e40c8ea6cbc23f15"
+    },
+    {
+      "file": "final_explanations\\nij\\alpha\\alpha_10_seed_222.npz",
+      "passed": true,
+      "sha256": "43e58e4806004838b1cf291a047828070d45731cc544817fce030d1f10001263"
+    },
+    {
+      "file": "final_explanations\\nij\\alpha\\alpha_10_seed_333.npz",
+      "passed": true,
+      "sha256": "e5c6784fd1f63c8cf8db44db60c18989a9f50be729519d6d06e0820f60e6d94b"
+    },
+    {
+      "file": "final_explanations\\nij\\alpha\\alpha_1_seed_111.npz",
+      "passed": true,
+      "sha256": "67fb5445b54076fbe54aa23cc20305fc55565a8cc45492601771f0b9e0a03e9b"
+    },
+    {
+      "file": "final_explanations\\nij\\alpha\\alpha_1_seed_222.npz",
+      "passed": true,
+      "sha256": "5bb8289535eb371b11ab5c3c704f80dbb534c1839ecef19461d2d4fd4d3df99b"
+    },
+    {
+      "file": "final_explanations\\nij\\alpha\\alpha_1_seed_333.npz",
+      "passed": true,
+      "sha256": "356cf40c0e4a010fd1a334cca31b74b9b2a76d3b2339e9545573fba37ae1c17c"
+    },
+    {
+      "file": "final_explanations\\nij\\references\\kernelshap_balanced8_seed_111.npz",
+      "passed": true,
+      "sha256": "c0d0cde654aeed242a8f05ace6fe149313f914c1a52900793eb89087174929e8"
+    },
+    {
+      "file": "final_explanations\\nij\\references\\kernelshap_balanced8_seed_222.npz",
+      "passed": true,
+      "sha256": "5d2dac2d973a0ad29e4a3ab4215deb5a7a503f727a6745dcef3895438a65c1bf"
+    },
+    {
+      "file": "final_explanations\\nij\\references\\kernelshap_balanced8_seed_333.npz",
+      "passed": true,
+      "sha256": "9aa1714b6a6a385f02298fa85bbac46af818ec5ccb4dabdf2f40caba2ed4d342"
+    },
+    {
+      "file": "final_explanations\\nij\\references\\kernelshap_majority8_seed_111.npz",
+      "passed": true,
+      "sha256": "61f0abd891b918c176462f583cae55dbd835a671855ef6c5b12e314f4a49fad7"
+    },
+    {
+      "file": "final_explanations\\nij\\references\\kernelshap_majority8_seed_222.npz",
+      "passed": true,
+      "sha256": "8e4e9b3dd4fe757ef2c79868b5692bf085dc431afe6f481637b7bbf460068a1f"
+    },
+    {
+      "file": "final_explanations\\nij\\references\\kernelshap_majority8_seed_333.npz",
+      "passed": true,
+      "sha256": "09010dd77a67a1b3947500481f9116fc3da97461960125f224c01aa924127b26"
+    },
+    {
+      "file": "final_explanations\\nij\\references\\kernelshap_minority8_seed_111.npz",
+      "passed": true,
+      "sha256": "40e6ea135790354107a318f5ce87e49a450f6b44be9577b82ff395143d4c3a5a"
+    },
+    {
+      "file": "final_explanations\\nij\\references\\kernelshap_minority8_seed_222.npz",
+      "passed": true,
+      "sha256": "7a6252449716c05a5dbd364f46bddccc67a23340e017463e87cb572e05d4bd85"
+    },
+    {
+      "file": "final_explanations\\nij\\references\\kernelshap_minority8_seed_333.npz",
+      "passed": true,
+      "sha256": "63e5ec8b40004e7bf22abf6ea6276958bdb273232f394e3e8abd8c2f78a0efd0"
+    },
+    {
+      "file": "final_explanations\\nij\\references\\kernelshap_uniform8_seed_111.npz",
+      "passed": true,
+      "sha256": "f60eeed64434a46d5abc1ff2c0986faea9d78d0984b980cf139d564d5a1e042d"
+    },
+    {
+      "file": "final_explanations\\nij\\references\\kernelshap_uniform8_seed_222.npz",
+      "passed": true,
+      "sha256": "e7cdb84d19cabf8ead41e60864d6b03437de1d0327394616cf1086b6eff08bf6"
+    },
+    {
+      "file": "final_explanations\\nij\\references\\kernelshap_uniform8_seed_333.npz",
+      "passed": true,
+      "sha256": "843267c8c9d36bde40a58e50a286b0c1312e423d73051a45bedcfb79783bc412"
+    },
+    {
+      "file": "final_explanations\\nij\\references\\lime_balanced8_seed_111.npz",
+      "passed": true,
+      "sha256": "4af22a645ae3181df07cc3bcc2e9a4c7dfd1a594aadb1dd222f2c03efcaee841"
+    },
+    {
+      "file": "final_explanations\\nij\\references\\lime_balanced8_seed_222.npz",
+      "passed": true,
+      "sha256": "1eee7c9cd8c530e39e3ed452d629dbe17679aae8b9403564ad4a64e983a3cba2"
+    },
+    {
+      "file": "final_explanations\\nij\\references\\lime_balanced8_seed_333.npz",
+      "passed": true,
+      "sha256": "7c24c9d328b9b58725a61bace7e7b9a1c7995c608898d50b1159202aa8e05456"
+    },
+    {
+      "file": "final_explanations\\nij\\references\\lime_majority8_seed_111.npz",
+      "passed": true,
+      "sha256": "cc0ee45a75b464b299eaea293e5acb57e3ba6131b06282173d1737a02f3d7bc1"
+    },
+    {
+      "file": "final_explanations\\nij\\references\\lime_majority8_seed_222.npz",
+      "passed": true,
+      "sha256": "2e7b04873ec892efb28c9b789959838fdb9a9a30f1f1b083fa9ac5970cbe496f"
+    },
+    {
+      "file": "final_explanations\\nij\\references\\lime_majority8_seed_333.npz",
+      "passed": true,
+      "sha256": "bcfce80efbcaedf422c40ef72fb36d3f0d825985f95689683cceca4466b09c7c"
+    },
+    {
+      "file": "final_explanations\\nij\\references\\lime_minority8_seed_111.npz",
+      "passed": true,
+      "sha256": "fb52b2d8d25556a2a6fd9824ce8ca0d370a4f24389e3c926b3ca3c027421a857"
+    },
+    {
+      "file": "final_explanations\\nij\\references\\lime_minority8_seed_222.npz",
+      "passed": true,
+      "sha256": "e28dd1c08af6ba605bcacc53516a6575c5cddc066665bfd7e51d7132625d2a74"
+    },
+    {
+      "file": "final_explanations\\nij\\references\\lime_minority8_seed_333.npz",
+      "passed": true,
+      "sha256": "d073b5c424fb6855555d0ada2c3dae59403ae59eb91845fecc3cd51c37988647"
+    },
+    {
+      "file": "final_explanations\\nij\\references\\lime_uniform8_seed_111.npz",
+      "passed": true,
+      "sha256": "2ad5d9af22be8eff20628c416d0bfd2fb92f349a154d439ab595d0740c488ea4"
+    },
+    {
+      "file": "final_explanations\\nij\\references\\lime_uniform8_seed_222.npz",
+      "passed": true,
+      "sha256": "9b266547214eff920b8839d93a66e492ddec55642f27b0fb395e03fd7580955a"
+    },
+    {
+      "file": "final_explanations\\nij\\references\\lime_uniform8_seed_333.npz",
+      "passed": true,
+      "sha256": "21fa03a2294454e93c46459e8c56b4e8334c13cf14b0ba0dc0b58e42357b2337"
+    },
+    {
+      "file": "final_explanations\\credit\\alpha\\alpha_0.01_seed_111.npz",
+      "passed": true,
+      "sha256": "5797a719723996139336976b3b8e1de985b5179e50a76144f04d0b6b43a54803"
+    },
+    {
+      "file": "final_explanations\\credit\\alpha\\alpha_0.01_seed_222.npz",
+      "passed": true,
+      "sha256": "1256ec5463a5d77001dd80c67952daf5bb3920ffaf0361c71ea334f49a652ce2"
+    },
+    {
+      "file": "final_explanations\\credit\\alpha\\alpha_0.01_seed_333.npz",
+      "passed": true,
+      "sha256": "326a528b9821f7be5228c0a209bb09b8ab6186922f9930274f625a923f4ff649"
+    },
+    {
+      "file": "final_explanations\\credit\\alpha\\alpha_0.1_seed_111.npz",
+      "passed": true,
+      "sha256": "357356a9547025c306b4d3c2b50b94eb9d1c65826e8d91cba1b8ef971fe0773b"
+    },
+    {
+      "file": "final_explanations\\credit\\alpha\\alpha_0.1_seed_222.npz",
+      "passed": true,
+      "sha256": "7105605646957684f5f1e5a2b5cb2fce698698b3a8be15acbd6a509134184483"
+    },
+    {
+      "file": "final_explanations\\credit\\alpha\\alpha_0.1_seed_333.npz",
+      "passed": true,
+      "sha256": "7df06f8e80c68e7382a9097e9c4a671a9cf6dd4d4b7cb1ddc6dd3b6f6748534f"
+    },
+    {
+      "file": "final_explanations\\credit\\alpha\\alpha_100_seed_111.npz",
+      "passed": true,
+      "sha256": "28321c43b5b62d06756aefbbe1ce8fb382e399efb516103e41fc4bf6044e22b6"
+    },
+    {
+      "file": "final_explanations\\credit\\alpha\\alpha_100_seed_222.npz",
+      "passed": true,
+      "sha256": "b709f07a72403f93b77257d31bb53ee0cd5a230fc6d9feea6afd534479e06b7f"
+    },
+    {
+      "file": "final_explanations\\credit\\alpha\\alpha_100_seed_333.npz",
+      "passed": true,
+      "sha256": "5d6ed9f0c1d56d3e58e68fb5a222263018e8af722dd51bbd85f1dc5fb70ee18e"
+    },
+    {
+      "file": "final_explanations\\credit\\alpha\\alpha_10_seed_111.npz",
+      "passed": true,
+      "sha256": "f8e02a47cf46691b2c3f533068cce830d7752629acf076567e27434045f9dabb"
+    },
+    {
+      "file": "final_explanations\\credit\\alpha\\alpha_10_seed_222.npz",
+      "passed": true,
+      "sha256": "9ff3a703b911d6aeec96a09ff7ea53dca13f4915c31cfb8a454b8b2ca4a39806"
+    },
+    {
+      "file": "final_explanations\\credit\\alpha\\alpha_10_seed_333.npz",
+      "passed": true,
+      "sha256": "cd1dbe0c13cd6a3ad51e3c75e745a06aacdcc764f1ba023d351a0d9a6dfc0f89"
+    },
+    {
+      "file": "final_explanations\\credit\\alpha\\alpha_1_seed_111.npz",
+      "passed": true,
+      "sha256": "ba8ae017899c1c40042e3e54a691705dcf626d4519e6806173665828e9b0e573"
+    },
+    {
+      "file": "final_explanations\\credit\\alpha\\alpha_1_seed_222.npz",
+      "passed": true,
+      "sha256": "92bf3e6aaf8d49a5a6841f02cf8a57c9c525fb3d12d58ab90a91964248d98b36"
+    },
+    {
+      "file": "final_explanations\\credit\\alpha\\alpha_1_seed_333.npz",
+      "passed": true,
+      "sha256": "15a0bf2147ddc0beb04c9a3c29de317d4795dd22d1f7df82fdd5459b1b1999eb"
+    },
+    {
+      "file": "final_explanations\\credit\\references\\kernelshap_balanced8_seed_111.npz",
+      "passed": true,
+      "sha256": "dac9fffa448dfd8910a6c134003f2e5adad79e41aedf68cf2c5267567ddfcd85"
+    },
+    {
+      "file": "final_explanations\\credit\\references\\kernelshap_balanced8_seed_222.npz",
+      "passed": true,
+      "sha256": "c02196773fb3ebd0a58a4733fb578c8584daf9a2ad5e4ff461d88405d2ab33f8"
+    },
+    {
+      "file": "final_explanations\\credit\\references\\kernelshap_balanced8_seed_333.npz",
+      "passed": true,
+      "sha256": "e330b15a0e22b99acb7bb93deca371c98fe43b503715aafed177d66d5461b48e"
+    },
+    {
+      "file": "final_explanations\\credit\\references\\kernelshap_majority8_seed_111.npz",
+      "passed": true,
+      "sha256": "0493c6664ac51587c4f8c9d379b1df8de97aaa636608898c67db501ac000d7f1"
+    },
+    {
+      "file": "final_explanations\\credit\\references\\kernelshap_majority8_seed_222.npz",
+      "passed": true,
+      "sha256": "f05657d3a61717fd234358acccebdf0174a6f50e3bc4d04ce4b242947071dfc9"
+    },
+    {
+      "file": "final_explanations\\credit\\references\\kernelshap_majority8_seed_333.npz",
+      "passed": true,
+      "sha256": "d755e7e1f2a3355df2bf33345332ebfb9d275adcac589748fccf719ac24f6467"
+    },
+    {
+      "file": "final_explanations\\credit\\references\\kernelshap_minority8_seed_111.npz",
+      "passed": true,
+      "sha256": "d331f4b66696a208945e715cd44fff64cf40aed881682250f2c1c2afaa03bb21"
+    },
+    {
+      "file": "final_explanations\\credit\\references\\kernelshap_minority8_seed_222.npz",
+      "passed": true,
+      "sha256": "9f08a5dc19e2c453b5b25bc0313f507a6b35391e333e935a98471e05635eed3f"
+    },
+    {
+      "file": "final_explanations\\credit\\references\\kernelshap_minority8_seed_333.npz",
+      "passed": true,
+      "sha256": "adf835f1ba3bd6f894ce48a1a9fb4c5274378b4d75707f21a34d6f55374d9d6f"
+    },
+    {
+      "file": "final_explanations\\credit\\references\\kernelshap_uniform8_seed_111.npz",
+      "passed": true,
+      "sha256": "6719b7352b79789d9126dbce4dc799dd720227575d391ad7333ed8c561f6f9b5"
+    },
+    {
+      "file": "final_explanations\\credit\\references\\kernelshap_uniform8_seed_222.npz",
+      "passed": true,
+      "sha256": "5bdb36f7729745674438adbf4b9028f2c0fa5e098a257cc516397f40af52418e"
+    },
+    {
+      "file": "final_explanations\\credit\\references\\kernelshap_uniform8_seed_333.npz",
+      "passed": true,
+      "sha256": "8b0c36c50de66663cdf3c7187ff6d2e9f9ff9437a088dc2241cf034de9c26b56"
+    },
+    {
+      "file": "final_explanations\\credit\\references\\lime_balanced8_seed_111.npz",
+      "passed": true,
+      "sha256": "694c499110fd68c3534217cb61ebc341a53d2f0e6c1bee312849a1a82a384c61"
+    },
+    {
+      "file": "final_explanations\\credit\\references\\lime_balanced8_seed_222.npz",
+      "passed": true,
+      "sha256": "8bdba0693a05a5170b56916aa602e06e03dbbe467424ff4ac961c5e0af4cbd2f"
+    },
+    {
+      "file": "final_explanations\\credit\\references\\lime_balanced8_seed_333.npz",
+      "passed": true,
+      "sha256": "54d1abe0b373abed3486d599b7220c4f44f01069f7e05f2e62af1a12f0af8775"
+    },
+    {
+      "file": "final_explanations\\credit\\references\\lime_majority8_seed_111.npz",
+      "passed": true,
+      "sha256": "ddabaac88c329c02162a4d816331acb540b0d25ff215eb21f61dec34cfb93875"
+    },
+    {
+      "file": "final_explanations\\credit\\references\\lime_majority8_seed_222.npz",
+      "passed": true,
+      "sha256": "aef6746739e5e5bb2b69eff47fd93aea317fbdf196ee960bf6d99a85411dc905"
+    },
+    {
+      "file": "final_explanations\\credit\\references\\lime_majority8_seed_333.npz",
+      "passed": true,
+      "sha256": "9c1e5f310d3b58eb612327a8ff84a7874150b0da8b1c56eebd5f53e79343d311"
+    },
+    {
+      "file": "final_explanations\\credit\\references\\lime_minority8_seed_111.npz",
+      "passed": true,
+      "sha256": "acd76083feb9912256d1102443be09302a2aee2cc178b6b1781c5b541cf1da59"
+    },
+    {
+      "file": "final_explanations\\credit\\references\\lime_minority8_seed_222.npz",
+      "passed": true,
+      "sha256": "e6ec98b2b4564c28d0e4592a93b4a21c4e18d049390509ade05b0d1f72a00f2a"
+    },
+    {
+      "file": "final_explanations\\credit\\references\\lime_minority8_seed_333.npz",
+      "passed": true,
+      "sha256": "3b3254f2f2988b4fa4a03ef176096e51f4e56cf95735eca774b5ce9287c37e2c"
+    },
+    {
+      "file": "final_explanations\\credit\\references\\lime_uniform8_seed_111.npz",
+      "passed": true,
+      "sha256": "2475ccc05891037bab3fae76eb88e59d5a1b5339359f87d4d4fe94b09c8fd96f"
+    },
+    {
+      "file": "final_explanations\\credit\\references\\lime_uniform8_seed_222.npz",
+      "passed": true,
+      "sha256": "3fc2f0937dc92571f71c1d248148eb70092010fbb1e0740e1418bde23b44d6ae"
+    },
+    {
+      "file": "final_explanations\\credit\\references\\lime_uniform8_seed_333.npz",
+      "passed": true,
+      "sha256": "153bc3736d790102a1b3934ed6fcee1d4dea1798a8585f20d2c21dbf0537bd8e"
+    },
+    {
+      "file": "final_explanations\\adult\\alpha\\alpha_0.01_seed_111.npz",
+      "passed": true,
+      "sha256": "8c4ac198ffc0cb5f22c3435aff2ca31623f833a3dcf16096decf88473188ff23"
+    },
+    {
+      "file": "final_explanations\\adult\\alpha\\alpha_0.01_seed_222.npz",
+      "passed": true,
+      "sha256": "594cbfa8beb179d7bae9a23483b15af7756dc5d493f26d030ae72ba6a0ecc477"
+    },
+    {
+      "file": "final_explanations\\adult\\alpha\\alpha_0.01_seed_333.npz",
+      "passed": true,
+      "sha256": "ed092091148cbe770851db6894246e497b6b2acf7f19994e4f606bca35c0aa48"
+    },
+    {
+      "file": "final_explanations\\adult\\alpha\\alpha_0.1_seed_111.npz",
+      "passed": true,
+      "sha256": "2bdae01cceac6420520a1239e8e028f9959865e22cb3ab16c0f00e83986bb85d"
+    },
+    {
+      "file": "final_explanations\\adult\\alpha\\alpha_0.1_seed_222.npz",
+      "passed": true,
+      "sha256": "52bfc33b9d546f168a49a21e7242437bde636114a4a3e4c7910bed953a37a203"
+    },
+    {
+      "file": "final_explanations\\adult\\alpha\\alpha_0.1_seed_333.npz",
+      "passed": true,
+      "sha256": "8e4810b8ecdd5b904cc53e17d4a8c40eefe10203701c11f303d2c620f850e50e"
+    },
+    {
+      "file": "final_explanations\\adult\\alpha\\alpha_100_seed_111.npz",
+      "passed": true,
+      "sha256": "3ca416521fe5f6f1d3a8120d0b3d31e3e1582d4e66ad893713047a6075096b78"
+    },
+    {
+      "file": "final_explanations\\adult\\alpha\\alpha_100_seed_222.npz",
+      "passed": true,
+      "sha256": "ea26257af695e8b7662411852b0576bab67bca2b156cd1444959e0af1932cdc4"
+    },
+    {
+      "file": "final_explanations\\adult\\alpha\\alpha_100_seed_333.npz",
+      "passed": true,
+      "sha256": "218b0a9b2baea5390bcd2da3853f38490a6c12dd587d7f2f5ad46939a387dfbd"
+    },
+    {
+      "file": "final_explanations\\adult\\alpha\\alpha_10_seed_111.npz",
+      "passed": true,
+      "sha256": "b2c7b8f5a17c0080acb5c2c7579093738974f655d0863a4f9379c1dd9252305c"
+    },
+    {
+      "file": "final_explanations\\adult\\alpha\\alpha_10_seed_222.npz",
+      "passed": true,
+      "sha256": "db1441cf84105c8cafea4249be9c34928d9ccac0239e7eaf053dd3b480bc3478"
+    },
+    {
+      "file": "final_explanations\\adult\\alpha\\alpha_10_seed_333.npz",
+      "passed": true,
+      "sha256": "fd68bd21996aa29e1b4696a9dc72015feb0f2487d429da614a9e677aed913e23"
+    },
+    {
+      "file": "final_explanations\\adult\\alpha\\alpha_1_seed_111.npz",
+      "passed": true,
+      "sha256": "21578f3feebbd6cb17d2391effe8a60b833beea0976c6129ccf30467c989773d"
+    },
+    {
+      "file": "final_explanations\\adult\\alpha\\alpha_1_seed_222.npz",
+      "passed": true,
+      "sha256": "31b75d4899f5b31d8f1d782509fd8333f48822a649f7b2bbe05c7fde444ecf6c"
+    },
+    {
+      "file": "final_explanations\\adult\\alpha\\alpha_1_seed_333.npz",
+      "passed": true,
+      "sha256": "988cad605d460d6cfa2cbd42aa9d04ab2ffd32a69b538abf3a1bf9ec67af64ae"
+    },
+    {
+      "file": "final_explanations\\adult\\references\\kernelshap_balanced8_seed_111.npz",
+      "passed": true,
+      "sha256": "60737f0deb522682677408a53b58be655d133b11f2cfcc39af2c093193f3a69e"
+    },
+    {
+      "file": "final_explanations\\adult\\references\\kernelshap_balanced8_seed_222.npz",
+      "passed": true,
+      "sha256": "e0a84162a308f4ac638ec07930a48ab403f14ca337b41b096bc379457f7d5b18"
+    },
+    {
+      "file": "final_explanations\\adult\\references\\kernelshap_balanced8_seed_333.npz",
+      "passed": true,
+      "sha256": "7d0cf18b8b7c8cf13c08bf36140020bd992d6ddb6702873af8f28cfc0b17e9d8"
+    },
+    {
+      "file": "final_explanations\\adult\\references\\kernelshap_majority8_seed_111.npz",
+      "passed": true,
+      "sha256": "820a4d38a9a66772941a8d60f42386cd52f3a4607ecc299ac72cf4b3230b0a0d"
+    },
+    {
+      "file": "final_explanations\\adult\\references\\kernelshap_majority8_seed_222.npz",
+      "passed": true,
+      "sha256": "2f143aabe4d41e2d1fceb2c82415a229be1bbb28fd9dee4eafeca2b4f40866b3"
+    },
+    {
+      "file": "final_explanations\\adult\\references\\kernelshap_majority8_seed_333.npz",
+      "passed": true,
+      "sha256": "112e9e6257f8d5d643c32dd3bed4e32061d033d304ccc56c506c1cd6bbbb6e82"
+    },
+    {
+      "file": "final_explanations\\adult\\references\\kernelshap_minority8_seed_111.npz",
+      "passed": true,
+      "sha256": "f53307a46c4ef6059f53be3a77ff3f19bc90684740eac884fa1c1aca2c359ffb"
+    },
+    {
+      "file": "final_explanations\\adult\\references\\kernelshap_minority8_seed_222.npz",
+      "passed": true,
+      "sha256": "5f09d44df3b058a0d796add23d641b268492abf7cb4bcbab227b8cb7211967f7"
+    },
+    {
+      "file": "final_explanations\\adult\\references\\kernelshap_minority8_seed_333.npz",
+      "passed": true,
+      "sha256": "af3c1708c8c38056e02312015b3a182121beba47f44da2ab50add8520dadae18"
+    },
+    {
+      "file": "final_explanations\\adult\\references\\kernelshap_uniform8_seed_111.npz",
+      "passed": true,
+      "sha256": "20c21a80c63ebf0d10e28a944eac097a45125329dceb636fafa8ed725536ff3a"
+    },
+    {
+      "file": "final_explanations\\adult\\references\\kernelshap_uniform8_seed_222.npz",
+      "passed": true,
+      "sha256": "0c87f961882949496b2fd8aa5627bd7e0de18663d083f9afdccd20dbf1c74f91"
+    },
+    {
+      "file": "final_explanations\\adult\\references\\kernelshap_uniform8_seed_333.npz",
+      "passed": true,
+      "sha256": "7102486167acbc5e8efcfa7b7c1cade3faa486d109da82b6704c94fd21f27df4"
+    },
+    {
+      "file": "final_explanations\\adult\\references\\lime_balanced8_seed_111.npz",
+      "passed": true,
+      "sha256": "df7712d145439e8cfb2640dc8b8cc0cdc330f0dbefc3f69afa899b82abd99ee0"
+    },
+    {
+      "file": "final_explanations\\adult\\references\\lime_balanced8_seed_222.npz",
+      "passed": true,
+      "sha256": "56befe34b70d730afa4182e0fe2566ffec0e3af3c15e40ef07d8c9d22c930585"
+    },
+    {
+      "file": "final_explanations\\adult\\references\\lime_balanced8_seed_333.npz",
+      "passed": true,
+      "sha256": "bf9b2c91fd39ef8858d5f6d618aab9a867ddad652c47d39e15c554f50546cba2"
+    },
+    {
+      "file": "final_explanations\\adult\\references\\lime_majority8_seed_111.npz",
+      "passed": true,
+      "sha256": "6e5add35eb4d59e508a69955b075c64101bf557d6c78481e12608ec14fd4dd00"
+    },
+    {
+      "file": "final_explanations\\adult\\references\\lime_majority8_seed_222.npz",
+      "passed": true,
+      "sha256": "c5512484b8e679ed6768472779b116ffa206b33b5be4410444eaca7b26993aee"
+    },
+    {
+      "file": "final_explanations\\adult\\references\\lime_majority8_seed_333.npz",
+      "passed": true,
+      "sha256": "100b3c076c54b17e3f8463d9c766e0dccd540c2ce3437a750a6b6e1718df0f46"
+    },
+    {
+      "file": "final_explanations\\adult\\references\\lime_minority8_seed_111.npz",
+      "passed": true,
+      "sha256": "ab629c6c6a8675947890a3598efa9b71492f08e61762c760f53a1d6965837cc8"
+    },
+    {
+      "file": "final_explanations\\adult\\references\\lime_minority8_seed_222.npz",
+      "passed": true,
+      "sha256": "aaecd146d59601efb1ae9d1b7ec8175dec9a63dba83a4db74d2c97e61d8e40f0"
+    },
+    {
+      "file": "final_explanations\\adult\\references\\lime_minority8_seed_333.npz",
+      "passed": true,
+      "sha256": "b9a47cfb857683b6658c3843570fc1482aea9c5c7351ffbc469dae957b834fe1"
+    },
+    {
+      "file": "final_explanations\\adult\\references\\lime_uniform8_seed_111.npz",
+      "passed": true,
+      "sha256": "80e769c01ee1bf8f6635acea3fe521e7114c04964ccae3ba09170b77a8643a63"
+    },
+    {
+      "file": "final_explanations\\adult\\references\\lime_uniform8_seed_222.npz",
+      "passed": true,
+      "sha256": "b7251bee2288c3515f984692bd141c01272ae10038041989ad0e140f58ebe2f3"
+    },
+    {
+      "file": "final_explanations\\adult\\references\\lime_uniform8_seed_333.npz",
+      "passed": true,
+      "sha256": "eef0c1f69ac555d47af08c5234d7687b8dcae400fbafd85fb5d5033c491dbabf"
+    }
+  ],
+  "complete": true,
+  "max_metric_error": 0.0,
+  "max_prediction_reconstruction_error": 0.0,
+  "max_shap_efficiency_error": 3.9968028886505635e-15,
+  "max_independent_wls_error": 5.2735593669694936e-15,
+  "n_models": 15,
+  "n_explanation_runs": 117,
+  "expected_explanation_runs": 117,
+  "script_sha256": "d268664096245ad228fc09877698a77f542f76d301242dd6f8bf20b7533b4a46"
+}

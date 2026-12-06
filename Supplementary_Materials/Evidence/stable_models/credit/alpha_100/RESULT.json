@@ -1,0 +1,159 @@
+{
+  "domain": "credit",
+  "alpha": 100.0,
+  "converged": true,
+  "convergence_definition": "same-objective L-BFGS termination plus tighter-restart objective/probability stability",
+  "objective": 0.6032164170813731,
+  "gradient_inf": 8.748429503431781e-05,
+  "checks": {
+    "first_success": true,
+    "continuation_success": true,
+    "objective_change_le_1e_6": true,
+    "training_probability_max_le_0_001": true,
+    "validation_probability_max_le_0_001": true
+  },
+  "continuation": {
+    "chunk": 1,
+    "accepted": true,
+    "checks": {
+      "first_success": true,
+      "continuation_success": true,
+      "objective_change_le_1e_6": true,
+      "training_probability_max_le_0_001": true,
+      "validation_probability_max_le_0_001": true
+    },
+    "first_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "continuation_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "first_iterations": 30,
+    "continuation_iterations": 4,
+    "first_nfev": 46,
+    "continuation_nfev": 16,
+    "objective_before_continuation": 0.6032164607642936,
+    "objective": 0.6032164170813731,
+    "objective_change": -4.3682920503052e-08,
+    "training_probability_max_change": 2.2091094642462394e-05,
+    "validation_probability_max_change": 8.432786902545786e-06,
+    "gradient_inf": 8.748429503431781e-05,
+    "seconds_this_attempt": 0.10379624366760254
+  },
+  "attempts": [
+    {
+      "chunk": 1,
+      "accepted": true,
+      "checks": {
+        "first_success": true,
+        "continuation_success": true,
+        "objective_change_le_1e_6": true,
+        "training_probability_max_le_0_001": true,
+        "validation_probability_max_le_0_001": true
+      },
+      "first_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "continuation_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "first_iterations": 30,
+      "continuation_iterations": 4,
+      "first_nfev": 46,
+      "continuation_nfev": 16,
+      "objective_before_continuation": 0.6032164607642936,
+      "objective": 0.6032164170813731,
+      "objective_change": -4.3682920503052e-08,
+      "training_probability_max_change": 2.2091094642462394e-05,
+      "validation_probability_max_change": 8.432786902545786e-06,
+      "gradient_inf": 8.748429503431781e-05,
+      "seconds_this_attempt": 0.10379624366760254
+    }
+  ],
+  "metrics": {
+    "auc": 0.7927899849358475,
+    "logloss": 0.5822807960861411,
+    "brier": 0.19839606313314642,
+    "r2": 0.07248217329057305,
+    "accuracy": 0.69,
+    "prediction_std": 0.04004499323357461,
+    "prediction_min": 0.5791101622326925,
+    "prediction_max": 0.7836851289181918
+  },
+  "historical_300": {
+    "metrics": {
+      "auc": 0.7964261596800166,
+      "logloss": 0.5693125768563779,
+      "brier": 0.19254626757642507,
+      "r2": 0.09983044611301972,
+      "accuracy": 0.69,
+      "prediction_std": 0.05534336343392761,
+      "prediction_min": 0.5257570493715458,
+      "prediction_max": 0.8013934077673848
+    }
+  },
+  "native_adam": {
+    "domain": "credit",
+    "alpha": 100.0,
+    "n_fit": 700,
+    "n_valid": 300,
+    "encoded_inputs": 62,
+    "total_epochs": 670,
+    "converged": true,
+    "convergence_definition": "sklearn Adam training-loss criterion tol=1e-5, n_iter_no_change=100",
+    "budget_exhausted": false,
+    "adam_t": 670,
+    "no_improvement_count": 101,
+    "objective": 0.6035247855087034,
+    "gradient_inf": 0.00501858133433865,
+    "metrics": {
+      "auc": 0.7950755804893253,
+      "logloss": 0.5792980810528395,
+      "brier": 0.19710301353156473,
+      "r2": 0.07852728596743941,
+      "accuracy": 0.69,
+      "prediction_std": 0.043106119179583395,
+      "prediction_min": 0.5700692458138288,
+      "prediction_max": 0.7884244103387948
+    },
+    "backend": "CUDA_float64",
+    "historical_300": {
+      "metrics": {
+        "auc": 0.7964261596800166,
+        "logloss": 0.5693125768563779,
+        "brier": 0.19254626757642507,
+        "r2": 0.09983044611301972,
+        "accuracy": 0.69,
+        "prediction_std": 0.05534336343392761,
+        "prediction_min": 0.5257570493715458,
+        "prediction_max": 0.8013934077673848
+      }
+    },
+    "continuation_500": {
+      "extra_epochs": 500,
+      "objective_before": 0.6035247855087034,
+      "objective_after": 0.6032225239669108,
+      "objective_change": -0.00030226154179258113,
+      "training_probability_max_change": 0.011479437796440117,
+      "training_probability_mean_change": 0.002657232153214085,
+      "validation_probability_max_change": 0.010065519580401805,
+      "validation_probability_mean_change": 0.002575876867014031,
+      "gradient_inf_after": 0.0003237621446749474
+    },
+    "seconds_this_attempt": 1.5130362510681152,
+    "source_hashes": {
+      "D:\\MusicAI\\experiments\\probe_general_mechanism\\20261023\\legal_domain_kernelshap_credit_employment_v1\\data\\SouthGermanCredit.asc": "5f363343f356ca38a0236baab849e472846399b2176ccc5bd686483dd8a7562f",
+      "D:\\MusicAI\\experiments\\probe_general_mechanism\\20261023\\legal_domain_kernelshap_credit_employment_v1\\run_v2.py": "8da587f871ec85001b09a23c0c0459d0ddb6c131310f95728f066533c3f5c10e"
+    },
+    "protocol_sha256": "0d422aaf51a279a109cae9a9ff5a6fe9a91780c56abc2696ea99b7d8db534281",
+    "script_sha256": "1223281efaab03b366d2e3035892141389d00c91c8dab5777b5e8ee4bf752855"
+  },
+  "n_fit": 700,
+  "n_valid": 300,
+  "encoded_inputs": 62,
+  "adam_epochs": 670,
+  "lbfgs_iterations": 34,
+  "warm_start_source": "native_adam",
+  "source_hashes": {
+    "D:\\MusicAI\\experiments\\probe_general_mechanism\\20261023\\legal_domain_kernelshap_credit_employment_v1\\data\\SouthGermanCredit.asc": "5f363343f356ca38a0236baab849e472846399b2176ccc5bd686483dd8a7562f",
+    "D:\\MusicAI\\experiments\\probe_general_mechanism\\20261023\\legal_domain_kernelshap_credit_employment_v1\\run_v2.py": "8da587f871ec85001b09a23c0c0459d0ddb6c131310f95728f066533c3f5c10e"
+  },
+  "protocol_sha256": "a3007cbbebbf5f69bc2bc406f4e222c6c25160af6100a5c82980637ba9c9c510",
+  "script_sha256": "47f0771436c2b3c74634f88c026fdd9bd401db16b862e0f8ed0df713fa313bdd",
+  "initial_cpu_cuda_check": {
+    "loss_error": 1.1102230246251565e-16,
+    "gradient_max_error": 1.5612511283791264e-17
+  }
+}

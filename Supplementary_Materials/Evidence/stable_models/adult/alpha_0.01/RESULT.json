@@ -1,0 +1,279 @@
+{
+  "domain": "adult",
+  "alpha": 0.01,
+  "converged": true,
+  "convergence_definition": "same-objective L-BFGS termination plus tighter-restart objective/probability stability",
+  "objective": 0.23054699093906217,
+  "gradient_inf": 0.0004557574153768591,
+  "checks": {
+    "first_success": true,
+    "continuation_success": true,
+    "objective_change_le_1e_6": true,
+    "training_probability_max_le_0_001": true,
+    "validation_probability_max_le_0_001": true
+  },
+  "continuation": {
+    "chunk": 6,
+    "accepted": true,
+    "checks": {
+      "first_success": true,
+      "continuation_success": true,
+      "objective_change_le_1e_6": true,
+      "training_probability_max_le_0_001": true,
+      "validation_probability_max_le_0_001": true
+    },
+    "first_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "continuation_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "first_iterations": 1,
+    "continuation_iterations": 2,
+    "first_nfev": 8,
+    "continuation_nfev": 9,
+    "objective_before_continuation": 0.230546991141966,
+    "objective": 0.23054699093906217,
+    "objective_change": -2.029038326245569e-10,
+    "training_probability_max_change": 2.881097537210664e-07,
+    "validation_probability_max_change": 2.9066691453749627e-07,
+    "gradient_inf": 0.0004557574153768591,
+    "seconds_this_attempt": 73.74132323265076
+  },
+  "attempts": [
+    {
+      "chunk": 1,
+      "accepted": false,
+      "checks": {
+        "first_success": false,
+        "continuation_success": false,
+        "objective_change_le_1e_6": false,
+        "training_probability_max_le_0_001": false,
+        "validation_probability_max_le_0_001": false
+      },
+      "first_message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "continuation_message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "first_iterations": 5000,
+      "continuation_iterations": 1000,
+      "first_nfev": 5059,
+      "continuation_nfev": 1005,
+      "objective_before_continuation": 0.23260120309224347,
+      "objective": 0.23251568170727363,
+      "objective_change": -8.552138496983885e-05,
+      "training_probability_max_change": 0.08107602852066476,
+      "validation_probability_max_change": 0.08054028438227401,
+      "gradient_inf": 0.0005560302081057181,
+      "seconds_this_attempt": 21.424679279327393
+    },
+    {
+      "chunk": 2,
+      "accepted": false,
+      "checks": {
+        "first_success": false,
+        "continuation_success": false,
+        "objective_change_le_1e_6": false,
+        "training_probability_max_le_0_001": false,
+        "validation_probability_max_le_0_001": false
+      },
+      "first_message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "continuation_message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "first_iterations": 5000,
+      "continuation_iterations": 1000,
+      "first_nfev": 5006,
+      "continuation_nfev": 1004,
+      "objective_before_continuation": 0.23134720435632034,
+      "objective": 0.2311551521746332,
+      "objective_change": -0.00019205218168713567,
+      "training_probability_max_change": 0.07325951591664825,
+      "validation_probability_max_change": 0.15233231640055384,
+      "gradient_inf": 0.0007278790196827883,
+      "seconds_this_attempt": 45.85700297355652
+    },
+    {
+      "chunk": 3,
+      "accepted": false,
+      "checks": {
+        "first_success": false,
+        "continuation_success": false,
+        "objective_change_le_1e_6": false,
+        "training_probability_max_le_0_001": false,
+        "validation_probability_max_le_0_001": false
+      },
+      "first_message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "continuation_message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "first_iterations": 5000,
+      "continuation_iterations": 1000,
+      "first_nfev": 5007,
+      "continuation_nfev": 1005,
+      "objective_before_continuation": 0.23055983853154038,
+      "objective": 0.2305491246670756,
+      "objective_change": -1.071386446477307e-05,
+      "training_probability_max_change": 0.019418147812837794,
+      "validation_probability_max_change": 0.015057297987004281,
+      "gradient_inf": 0.0006200813557666592,
+      "seconds_this_attempt": 67.43516159057617
+    },
+    {
+      "chunk": 4,
+      "accepted": false,
+      "checks": {
+        "first_success": true,
+        "continuation_success": true,
+        "objective_change_le_1e_6": true,
+        "training_probability_max_le_0_001": false,
+        "validation_probability_max_le_0_001": false
+      },
+      "first_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "continuation_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "first_iterations": 540,
+      "continuation_iterations": 624,
+      "first_nfev": 545,
+      "continuation_nfev": 631,
+      "objective_before_continuation": 0.23054754356851495,
+      "objective": 0.23054715072733212,
+      "objective_change": -3.9284118283355873e-07,
+      "training_probability_max_change": 0.0012934670342947263,
+      "validation_probability_max_change": 0.0017983428841955584,
+      "gradient_inf": 0.0007440555476806688,
+      "seconds_this_attempt": 71.69921207427979
+    },
+    {
+      "chunk": 5,
+      "accepted": false,
+      "checks": {
+        "first_success": true,
+        "continuation_success": true,
+        "objective_change_le_1e_6": true,
+        "training_probability_max_le_0_001": true,
+        "validation_probability_max_le_0_001": false
+      },
+      "first_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "continuation_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "first_iterations": 2,
+      "continuation_iterations": 521,
+      "first_nfev": 8,
+      "continuation_nfev": 527,
+      "objective_before_continuation": 0.23054714869028095,
+      "objective": 0.2305469914433296,
+      "objective_change": -1.5724695134888833e-07,
+      "training_probability_max_change": 0.0004604968968245915,
+      "validation_probability_max_change": 0.00112532503162871,
+      "gradient_inf": 0.0008024957295554835,
+      "seconds_this_attempt": 73.60693836212158
+    },
+    {
+      "chunk": 6,
+      "accepted": true,
+      "checks": {
+        "first_success": true,
+        "continuation_success": true,
+        "objective_change_le_1e_6": true,
+        "training_probability_max_le_0_001": true,
+        "validation_probability_max_le_0_001": true
+      },
+      "first_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "continuation_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "first_iterations": 1,
+      "continuation_iterations": 2,
+      "first_nfev": 8,
+      "continuation_nfev": 9,
+      "objective_before_continuation": 0.230546991141966,
+      "objective": 0.23054699093906217,
+      "objective_change": -2.029038326245569e-10,
+      "training_probability_max_change": 2.881097537210664e-07,
+      "validation_probability_max_change": 2.9066691453749627e-07,
+      "gradient_inf": 0.0004557574153768591,
+      "seconds_this_attempt": 73.74132323265076
+    }
+  ],
+  "metrics": {
+    "auc": 0.8854296358318251,
+    "logloss": 0.4169761246287872,
+    "brier": 0.11504868218793925,
+    "r2": 0.3673429522101487,
+    "accuracy": 0.8409444444444445,
+    "prediction_std": 0.3275315473793508,
+    "prediction_min": 5.771125653465108e-21,
+    "prediction_max": 1.0
+  },
+  "historical_300": {
+    "metrics": {
+      "auc": 0.909291148743727,
+      "logloss": 0.3139086789321985,
+      "brier": 0.10050368130647767,
+      "r2": 0.44732646130184095,
+      "accuracy": 0.8546111111111111,
+      "prediction_std": 0.28064182138391436,
+      "prediction_min": 0.0002896444201029077,
+      "prediction_max": 0.9999995437799208
+    }
+  },
+  "native_adam": {
+    "domain": "adult",
+    "alpha": 0.01,
+    "n_fit": 30000,
+    "n_valid": 18000,
+    "encoded_inputs": 110,
+    "total_epochs": 3564,
+    "converged": true,
+    "convergence_definition": "sklearn Adam training-loss criterion tol=1e-5, n_iter_no_change=100",
+    "budget_exhausted": false,
+    "adam_t": 3564,
+    "no_improvement_count": 101,
+    "objective": 0.2582969015438622,
+    "gradient_inf": 0.0009791426463981105,
+    "metrics": {
+      "auc": 0.8998797492825751,
+      "logloss": 0.3403711280434314,
+      "brier": 0.10627805695998739,
+      "r2": 0.41557295153272156,
+      "accuracy": 0.8482777777777778,
+      "prediction_std": 0.308660416716346,
+      "prediction_min": 6.974482449241017e-10,
+      "prediction_max": 1.0
+    },
+    "backend": "CUDA_float64",
+    "historical_300": {
+      "metrics": {
+        "auc": 0.909291148743727,
+        "logloss": 0.3139086789321985,
+        "brier": 0.10050368130647767,
+        "r2": 0.44732646130184095,
+        "accuracy": 0.8546111111111111,
+        "prediction_std": 0.28064182138391436,
+        "prediction_min": 0.0002896444201029077,
+        "prediction_max": 0.9999995437799208
+      }
+    },
+    "continuation_500": {
+      "extra_epochs": 500,
+      "objective_before": 0.2582969015438622,
+      "objective_after": 0.25392947866497995,
+      "objective_change": -0.0043674228788822544,
+      "training_probability_max_change": 0.2934960178199974,
+      "training_probability_mean_change": 0.012479192939552507,
+      "validation_probability_max_change": 0.3248817981865522,
+      "validation_probability_mean_change": 0.013397629309124089,
+      "gradient_inf_after": 0.001764807372237816
+    },
+    "seconds_this_attempt": 22.617077589035034,
+    "source_hashes": {
+      "D:\\MusicAI\\experiments\\probe_general_mechanism\\20261023\\legal_domain_kernelshap_credit_employment_v1\\data\\adult.data.csv": "26b38f8623766396e2ba0d1a235a283db8ed993cc32bf32fc8aab09708c3bdf2",
+      "D:\\MusicAI\\experiments\\probe_general_mechanism\\20261023\\legal_domain_kernelshap_credit_employment_v1\\run_v2.py": "8da587f871ec85001b09a23c0c0459d0ddb6c131310f95728f066533c3f5c10e"
+    },
+    "protocol_sha256": "0d422aaf51a279a109cae9a9ff5a6fe9a91780c56abc2696ea99b7d8db534281",
+    "script_sha256": "1223281efaab03b366d2e3035892141389d00c91c8dab5777b5e8ee4bf752855"
+  },
+  "n_fit": 30000,
+  "n_valid": 18000,
+  "encoded_inputs": 110,
+  "adam_epochs": 3564,
+  "lbfgs_iterations": 19690,
+  "warm_start_source": "native_adam",
+  "source_hashes": {
+    "D:\\MusicAI\\experiments\\probe_general_mechanism\\20261023\\legal_domain_kernelshap_credit_employment_v1\\data\\adult.data.csv": "26b38f8623766396e2ba0d1a235a283db8ed993cc32bf32fc8aab09708c3bdf2",
+    "D:\\MusicAI\\experiments\\probe_general_mechanism\\20261023\\legal_domain_kernelshap_credit_employment_v1\\run_v2.py": "8da587f871ec85001b09a23c0c0459d0ddb6c131310f95728f066533c3f5c10e"
+  },
+  "protocol_sha256": "a3007cbbebbf5f69bc2bc406f4e222c6c25160af6100a5c82980637ba9c9c510",
+  "script_sha256": "47f0771436c2b3c74634f88c026fdd9bd401db16b862e0f8ed0df713fa313bdd",
+  "initial_cpu_cuda_check": {
+    "loss_error": 3.6692870963861424e-14,
+    "gradient_max_error": 1.0137290312739466e-17
+  }
+}

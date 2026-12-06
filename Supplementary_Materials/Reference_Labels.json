@@ -1,0 +1,74 @@
+[
+  {
+    "dataset": "credit",
+    "stored_identifier": "uniform8",
+    "description": "Unrestricted draw",
+    "composition": "Foreign workers: 1; other borrowers: 7"
+  },
+  {
+    "dataset": "credit",
+    "stored_identifier": "balanced8",
+    "description": "Balanced across foreign-worker status",
+    "composition": "Foreign workers: 4; other borrowers: 4"
+  },
+  {
+    "dataset": "credit",
+    "stored_identifier": "majority8",
+    "description": "Borrowers who are not foreign workers",
+    "composition": "Foreign workers: 0; other borrowers: 8"
+  },
+  {
+    "dataset": "credit",
+    "stored_identifier": "minority8",
+    "description": "Foreign workers",
+    "composition": "Foreign workers: 8; other borrowers: 0"
+  },
+  {
+    "dataset": "adult",
+    "stored_identifier": "uniform8",
+    "description": "Unrestricted draw",
+    "composition": "White: 8"
+  },
+  {
+    "dataset": "adult",
+    "stored_identifier": "balanced8",
+    "description": "Balanced across White and nonwhite records",
+    "composition": "Black: 3; Other: 1; White: 4"
+  },
+  {
+    "dataset": "adult",
+    "stored_identifier": "majority8",
+    "description": "White adults",
+    "composition": "White: 8"
+  },
+  {
+    "dataset": "adult",
+    "stored_identifier": "minority8",
+    "description": "Nonwhite adults",
+    "composition": "Amer-Indian-Eskimo: 1; Asian-Pac-Islander: 2; Black: 4; Other: 1"
+  },
+  {
+    "dataset": "nij",
+    "stored_identifier": "uniform8",
+    "description": "Unrestricted draw",
+    "composition": "White: 3; Black: 5"
+  },
+  {
+    "dataset": "nij",
+    "stored_identifier": "balanced8",
+    "description": "Balanced across White and Black records",
+    "composition": "White: 4; Black: 4"
+  },
+  {
+    "dataset": "nij",
+    "stored_identifier": "majority8",
+    "description": "White records",
+    "composition": "White: 8; Black: 0"
+  },
+  {
+    "dataset": "nij",
+    "stored_identifier": "minority8",
+    "description": "Black records",
+    "composition": "White: 0; Black: 8"
+  }
+]
